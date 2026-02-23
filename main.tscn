@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://bni7d0smsr8va"]
+
+[ext_resource type="Script" uid="uid://b6t5mmq8aup8v" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Control" type="Control" unique_id=1248933073]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ig7tw")
+
+[node name="TitleLabel" type="Label" parent="." unique_id=1535614796]
+layout_mode = 0
+offset_right = 93.0
+offset_bottom = 23.0
+text = "BLACKJACK"
+
+[node name="InfoLabel" type="Label" parent="." unique_id=1212198481]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 39.0
+offset_right = 107.0
+offset_bottom = 62.0
+text = "Hit GO to Play"
+
+[node name="PlayerLabel" type="Label" parent="." unique_id=1137536405]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="ComputerLabel" type="Label" parent="." unique_id=789642537]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="ResultLabel" type="Label" parent="." unique_id=1741173951]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="GoButton" type="Button" parent="." unique_id=2041695631]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 72.0
+offset_right = 62.0
+offset_bottom = 103.0
+text = "GO"
+
+[node name="StandButton" type="Button" parent="." unique_id=2105745151]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 114.0
+offset_right = 78.0
+offset_bottom = 145.0
+text = "STAND"
+
+[node name="HitButton" type="Button" parent="." unique_id=110981593]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 156.0
+offset_right = 63.0
+offset_bottom = 187.0
+text = "HIT"
+
+[node name="ReplayButton" type="Button" parent="." unique_id=1964684653]
+visible = false
+layout_mode = 0
+offset_top = 198.0
+offset_right = 101.0
+offset_bottom = 229.0
+text = "PLAY AGAIN"
+
+[connection signal="pressed" from="GoButton" to="." method="_on_go_button_pressed"]
+[connection signal="pressed" from="StandButton" to="." method="_on_stand_button_pressed"]
+[connection signal="pressed" from="HitButton" to="." method="_on_hit_button_pressed"]
+[connection signal="pressed" from="ReplayButton" to="." method="_on_replay_button_pressed"]
